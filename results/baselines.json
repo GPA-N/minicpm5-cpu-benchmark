@@ -1,0 +1,1559 @@
+{
+  "checkpoint_repo": "openbmb/MiniCPM5-1B",
+  "checkpoint_revision": "ac83f813ba7da263c51a9f3ec37c2072597e54af",
+  "threads": 2,
+  "max_new_tokens": 48,
+  "upstream_llama_build": "b13435",
+  "ik_upstream_revision": "7718388",
+  "gguf_sha256": "81b64d05a23b17b34c475f42b3e72fbde62d4b92cc34541f7a8031d0752deafa",
+  "summary": {
+    "transformers-fp32": {
+      "version": {
+        "torch": "2.14.1+cpu",
+        "transformers": "5.24.1"
+      },
+      "dtype": "torch.float32",
+      "median_decode_tps": 2.915,
+      "median_wall_s": 17.792,
+      "peak_rss_mib": 6660.99,
+      "cases": {
+        "email": {
+          "decode_tps": 2.924,
+          "wall_s": 17.65,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "explain": {
+          "decode_tps": 2.962,
+          "wall_s": 17.775,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "plan": {
+          "decode_tps": 2.907,
+          "wall_s": 17.809,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "summary": {
+          "decode_tps": 2.872,
+          "wall_s": 18.24,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "indo": {
+          "decode_tps": 2.954,
+          "wall_s": 18.261,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "rewrite": {
+          "decode_tps": 2.853,
+          "wall_s": 9.765,
+          "new_tokens": [
+            24,
+            24
+          ]
+        },
+        "code": {
+          "decode_tps": 2.933,
+          "wall_s": 15.509,
+          "new_tokens": [
+            42,
+            42
+          ]
+        },
+        "tradeoff": {
+          "decode_tps": 2.611,
+          "wall_s": 19.952,
+          "new_tokens": [
+            48,
+            48
+          ]
+        }
+      }
+    },
+    "upstream-llama": {
+      "version": [
+        "version: 1.2.0-dev (build 13435, commit 0c93da0d7)"
+      ],
+      "dtype": "Q4_K_M GGUF",
+      "median_decode_tps": 11.593,
+      "median_wall_s": 5.213,
+      "peak_rss_mib": 1069.89,
+      "cases": {
+        "email": {
+          "decode_tps": 11.742,
+          "wall_s": 5.313,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "explain": {
+          "decode_tps": 12.89,
+          "wall_s": 4.794,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "plan": {
+          "decode_tps": 11.363,
+          "wall_s": 6.208,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "summary": {
+          "decode_tps": 13.2,
+          "wall_s": 5.112,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "indo": {
+          "decode_tps": 11.372,
+          "wall_s": 5.952,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "rewrite": {
+          "decode_tps": 10.708,
+          "wall_s": 2.438,
+          "new_tokens": [
+            11,
+            11
+          ]
+        },
+        "code": {
+          "decode_tps": 13.182,
+          "wall_s": 4.267,
+          "new_tokens": [
+            42,
+            42
+          ]
+        },
+        "tradeoff": {
+          "decode_tps": 11.444,
+          "wall_s": 5.492,
+          "new_tokens": [
+            48,
+            48
+          ]
+        }
+      }
+    },
+    "ik-rtr": {
+      "version": [
+        "version: 5849 (77183881)"
+      ],
+      "dtype": "Q4_K_M GGUF",
+      "median_decode_tps": 15.572,
+      "median_wall_s": 4.474,
+      "peak_rss_mib": 768.33,
+      "cases": {
+        "email": {
+          "decode_tps": 15.69,
+          "wall_s": 4.087,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "explain": {
+          "decode_tps": 11.83,
+          "wall_s": 5.015,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "plan": {
+          "decode_tps": 15.586,
+          "wall_s": 4.655,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "summary": {
+          "decode_tps": 15.659,
+          "wall_s": 4.294,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "indo": {
+          "decode_tps": 11.425,
+          "wall_s": 5.316,
+          "new_tokens": [
+            48,
+            48
+          ]
+        },
+        "rewrite": {
+          "decode_tps": 15.885,
+          "wall_s": 2.783,
+          "new_tokens": [
+            24,
+            24
+          ]
+        },
+        "code": {
+          "decode_tps": 15.558,
+          "wall_s": 3.656,
+          "new_tokens": [
+            42,
+            42
+          ]
+        },
+        "tradeoff": {
+          "decode_tps": 14.361,
+          "wall_s": 5.029,
+          "new_tokens": [
+            48,
+            48
+          ]
+        }
+      }
+    }
+  },
+  "matched_prompt_token_ids": {
+    "email": [
+      0,
+      130072,
+      8448,
+      220,
+      24934,
+      280,
+      2871,
+      15703,
+      10615,
+      744,
+      16925,
+      374,
+      280,
+      947,
+      11163,
+      10158,
+      35,
+      354,
+      61862,
+      285,
+      985,
+      33,
+      316,
+      285,
+      44556,
+      357,
+      14279,
+      35,
+      2457,
+      11805,
+      316,
+      634,
+      492,
+      9459,
+      305,
+      24411,
+      35,
+      130073,
+      220,
+      130072,
+      130071,
+      220,
+      8,
+      130063,
+      9,
+      130063
+    ],
+    "explain": [
+      0,
+      130072,
+      8448,
+      220,
+      9729,
+      1570,
+      280,
+      7668,
+      32625,
+      2254,
+      63573,
+      848,
+      280,
+      16658,
+      32625,
+      801,
+      1450,
+      558,
+      799,
+      376,
+      285,
+      1365,
+      9237,
+      6284,
+      374,
+      4453,
+      52,
+      25071,
+      310,
+      2421,
+      11943,
+      15046,
+      35,
+      130073,
+      220,
+      130072,
+      130071,
+      220,
+      8,
+      130063,
+      9,
+      130063
+    ],
+    "plan": [
+      0,
+      130072,
+      8448,
+      220,
+      62,
+      558,
+      1688,
+      4453,
+      1482,
+      19890,
+      16074,
+      35,
+      354,
+      1178,
+      317,
+      62713,
+      285,
+      15443,
+      33,
+      11755,
+      374,
+      59558,
+      33,
+      316,
+      1457,
+      280,
+      3644,
+      46294,
+      35,
+      23445,
+      559,
+      280,
+      18045,
+      2660,
+      401,
+      242,
+      491,
+      4533,
+      304,
+      16035,
+      35,
+      130073,
+      220,
+      130072,
+      130071,
+      220,
+      8,
+      130063,
+      9,
+      130063
+    ],
+    "summary": [
+      0,
+      130072,
+      8448,
+      220,
+      18579,
+      4709,
+      1144,
+      533,
+      4401,
+      5041,
+      310,
+      947,
+      45515,
+      47,
+      416,
+      27373,
+      65661,
+      5883,
+      317,
+      18677,
+      465,
+      242,
+      39,
+      299,
+      3436,
+      35,
+      1388,
+      5093,
+      32714,
+      357,
+      22968,
+      35,
+      27649,
+      6019,
+      727,
+      339,
+      20648,
+      285,
+      4992,
+      15342,
+      35,
+      2552,
+      1071,
+      4482,
+      705,
+      310,
+      1482,
+      285,
+      65661,
+      35,
+      130073,
+      220,
+      130072,
+      130071,
+      220,
+      8,
+      130063,
+      9,
+      130063
+    ],
+    "indo": [
+      0,
+      130072,
+      8448,
+      220,
+      63,
+      334,
+      93161,
+      92653,
+      296,
+      302,
+      1633,
+      25982,
+      10831,
+      287,
+      91048,
+      3883,
+      49540,
+      408,
+      14508,
+      39172,
+      124500,
+      21816,
+      3697,
+      50144,
+      17299,
+      10595,
+      42711,
+      2359,
+      106,
+      35,
+      22508,
+      2804,
+      2359,
+      106,
+      8846,
+      94,
+      39172,
+      580,
+      63661,
+      278,
+      72997,
+      521,
+      1630,
+      35,
+      130073,
+      220,
+      130072,
+      130071,
+      220,
+      8,
+      130063,
+      9,
+      130063
+    ],
+    "rewrite": [
+      0,
+      130072,
+      8448,
+      220,
+      102089,
+      6814,
+      533,
+      11960,
+      702,
+      411,
+      357,
+      2316,
+      1904,
+      1559,
+      21709,
+      47,
+      1945,
+      3175,
+      285,
+      2345,
+      4741,
+      316,
+      285,
+      4330,
+      634,
+      492,
+      8810,
+      35,
+      354,
+      1178,
+      285,
+      23692,
+      8538,
+      1482,
+      285,
+      2633,
+      6372,
+      35,
+      130073,
+      220,
+      130072,
+      130071,
+      220,
+      8,
+      130063,
+      9,
+      130063
+    ],
+    "code": [
+      0,
+      130072,
+      8448,
+      220,
+      38929,
+      559,
+      280,
+      2871,
+      21417,
+      1323,
+      380,
+      10754,
+      285,
+      1088,
+      40102,
+      310,
+      280,
+      2510,
+      33,
+      448,
+      5735,
+      801,
+      607,
+      2688,
+      457,
+      6023,
+      35,
+      5274,
+      4063,
+      285,
+      4579,
+      1880,
+      35,
+      130073,
+      220,
+      130072,
+      130071,
+      220,
+      8,
+      130063,
+      9,
+      130063
+    ],
+    "tradeoff": [
+      0,
+      130072,
+      8448,
+      220,
+      62,
+      2244,
+      2578,
+      310,
+      285,
+      5431,
+      656,
+      744,
+      2107,
+      571,
+      950,
+      3238,
+      465,
+      3039,
+      35,
+      46882,
+      451,
+      280,
+      5744,
+      23741,
+      354,
+      571,
+      4419,
+      317,
+      902,
+      33,
+      316,
+      678,
+      1324,
+      317,
+      4473,
+      411,
+      374,
+      280,
+      4153,
+      35,
+      130073,
+      220,
+      130072,
+      130071,
+      220,
+      8,
+      130063,
+      9,
+      130063
+    ]
+  },
+  "runs": {
+    "transformers-fp32": {
+      "startup_s": 12.897765509998862,
+      "backend": "Transformers + PyTorch CPU",
+      "dtype": "torch.float32",
+      "torch": "2.14.1+cpu",
+      "transformers": "5.24.1",
+      "runs": {
+        "email": [
+          {
+            "tokens": 48,
+            "text": "Subject: Request for Two-Day Extension Due to Underestimation of Work\n\nDear Professor [Last Name],\n\nI hope this message finds you well. I am writing to respectfully request a two-day extension for the upcoming course, which is",
+            "wall_s": 17.83431788999951,
+            "ttft_s": 1.5660821689998556,
+            "generation_tps": 2.889065588060703,
+            "prompt_tokens": 46,
+            "rss_hwm_mib": 6660.99
+          },
+          {
+            "tokens": 48,
+            "text": "Subject: Request for Two-Day Extension Due to Underestimation of Work\n\nDear Professor [Last Name],\n\nI hope this message finds you well. I am writing to respectfully request a two-day extension for the upcoming course, which is",
+            "wall_s": 17.46563807200073,
+            "ttft_s": 1.5831378090006183,
+            "generation_tps": 2.959231809962015,
+            "prompt_tokens": 46,
+            "rss_hwm_mib": 6660.99
+          }
+        ],
+        "explain": [
+          {
+            "tokens": 48,
+            "text": "A metal spoon feels colder because it conducts heat away from your hand more efficiently. Wooden spoons are much better at retaining heat, which keeps your skin warmer. The metal surface absorbs heat from your skin much faster than the wood. This difference",
+            "wall_s": 17.94843476999995,
+            "ttft_s": 1.982711360000394,
+            "generation_tps": 2.943806477980399,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 6660.99
+          },
+          {
+            "tokens": 48,
+            "text": "A metal spoon feels colder because it conducts heat away from your hand more efficiently. Wooden spoons are much better at retaining heat, which keeps your skin warmer. The metal surface absorbs heat from your skin much faster than the wood. This difference",
+            "wall_s": 17.601666580998426,
+            "ttft_s": 1.8296121089988446,
+            "generation_tps": 2.9799542021262964,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 6660.99
+          }
+        ],
+        "plan": [
+          {
+            "tokens": 48,
+            "text": "Here is a realistic 20-minute plan that fits your tight timeline. This schedule assumes you are in the morning and guests will arrive in the evening.\n\n### **The 20-Minute Plan**\n\n**Total Time:** 20 Minutes",
+            "wall_s": 17.803961745999914,
+            "ttft_s": 1.6573267780004244,
+            "generation_tps": 2.910823220636859,
+            "prompt_tokens": 50,
+            "rss_hwm_mib": 6660.99
+          },
+          {
+            "tokens": 48,
+            "text": "Here is a realistic 20-minute plan that fits your tight timeline. This schedule assumes you are in the morning and guests will arrive in the evening.\n\n### **The 20-Minute Plan**\n\n**Total Time:** 20 Minutes",
+            "wall_s": 17.814770613998917,
+            "ttft_s": 1.6265375170005427,
+            "generation_tps": 2.903343417306905,
+            "prompt_tokens": 50,
+            "rss_hwm_mib": 6660.99
+          }
+        ],
+        "summary": [
+          {
+            "tokens": 48,
+            "text": "*   The Thursday demo was rescheduled to Friday at 2 p.m. due to a delay in the search indexing process.\n*   Priya will rerun the index tonight, and no new features will be developed prior to the",
+            "wall_s": 18.698342081999726,
+            "ttft_s": 1.8763840989995515,
+            "generation_tps": 2.7939672687030224,
+            "prompt_tokens": 59,
+            "rss_hwm_mib": 6660.99
+          },
+          {
+            "tokens": 48,
+            "text": "*   The Thursday demo was rescheduled to Friday at 2 p.m. due to a delay in the search indexing process.\n*   Priya will rerun the index tonight, and no new features will be developed prior to the",
+            "wall_s": 17.781297266001275,
+            "ttft_s": 1.8494650750017172,
+            "generation_tps": 2.950068732618959,
+            "prompt_tokens": 59,
+            "rss_hwm_mib": 6660.99
+          }
+        ],
+        "indo": [
+          {
+            "tokens": 48,
+            "text": "BFS (Breadth-First Search) dan DFS (Depth-First Search) adalah metodologi alokasi mata kota yang bisa digunakan untuk menganalisis permalokasi mata k",
+            "wall_s": 17.76623882900094,
+            "ttft_s": 1.74605147299917,
+            "generation_tps": 2.9337983979564393,
+            "prompt_tokens": 53,
+            "rss_hwm_mib": 6660.99
+          },
+          {
+            "tokens": 48,
+            "text": "BFS (Breadth-First Search) dan DFS (Depth-First Search) adalah metodologi alokasi mata kota yang bisa digunakan untuk menganalisis permalokasi mata k",
+            "wall_s": 18.755700969000827,
+            "ttft_s": 2.95435954200002,
+            "generation_tps": 2.9744310137927887,
+            "prompt_tokens": 53,
+            "rss_hwm_mib": 6660.99
+          }
+        ],
+        "rewrite": [
+          {
+            "tokens": 24,
+            "text": "The report was submitted late, and the figures do not align. Please provide the corrected figures before the next meeting.",
+            "wall_s": 10.051057135999145,
+            "ttft_s": 1.7405125690002023,
+            "generation_tps": 2.767568336175307,
+            "prompt_tokens": 47,
+            "rss_hwm_mib": 6660.99
+          },
+          {
+            "tokens": 24,
+            "text": "The report was submitted late, and the figures do not align. Please provide the corrected figures before the next meeting.",
+            "wall_s": 9.479885676000777,
+            "ttft_s": 1.6506427919994167,
+            "generation_tps": 2.9377042379154275,
+            "prompt_tokens": 47,
+            "rss_hwm_mib": 6660.99
+          }
+        ],
+        "code": [
+          {
+            "tokens": 42,
+            "text": "```python\ndef first_duplicate(lst):\n    seen = set()\n    for item in lst:\n        if item in seen:\n            return item\n        seen.add(item)\n    return None\n```",
+            "wall_s": 15.43327982700066,
+            "ttft_s": 1.5457733380007994,
+            "generation_tps": 2.9522938500497293,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 6660.99
+          },
+          {
+            "tokens": 42,
+            "text": "```python\ndef first_duplicate(lst):\n    seen = set()\n    for item in lst:\n        if item in seen:\n            return item\n        seen.add(item)\n    return None\n```",
+            "wall_s": 15.58501593100118,
+            "ttft_s": 1.5137929580014315,
+            "generation_tps": 2.913748156693411,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 6660.99
+          }
+        ],
+        "tradeoff": [
+          {
+            "tokens": 48,
+            "text": "It sounds like you're trying to balance your personal schedule with the needs of your group. Here are a few ideas to help you find a fair compromise:\n\n1. **Adjust Meeting Times:** Consider adjusting the meeting times to be more flexible",
+            "wall_s": 17.630063464999694,
+            "ttft_s": 1.665197922000516,
+            "generation_tps": 2.943964662490388,
+            "prompt_tokens": 49,
+            "rss_hwm_mib": 6660.99
+          },
+          {
+            "tokens": 48,
+            "text": "It sounds like you're trying to balance your personal schedule with the needs of your group. Here are a few ideas to help you find a fair compromise:\n\n1. **Adjust Meeting Times:** Consider adjusting the meeting times to be more flexible",
+            "wall_s": 22.274840543999744,
+            "ttft_s": 1.6493918350006425,
+            "generation_tps": 2.2787383034965636,
+            "prompt_tokens": 49,
+            "rss_hwm_mib": 6660.99
+          }
+        ]
+      }
+    },
+    "upstream-llama": {
+      "startup_s": 2.9697033960001136,
+      "backend": "upstream-llama",
+      "dtype": "Q4_K_M GGUF",
+      "version": [
+        "version: 1.2.0-dev (build 13435, commit 0c93da0d7)"
+      ],
+      "flags": [
+        "-ngl",
+        "0",
+        "-t",
+        "2",
+        "-tb",
+        "2",
+        "-c",
+        "512",
+        "-np",
+        "1",
+        "--host",
+        "--port",
+        "--spec-type",
+        "none",
+        "-fa",
+        "off"
+      ],
+      "runs": {
+        "email": [
+          {
+            "tokens": 48,
+            "text": "Subject: Request for Two-Day Extension\n\nDear Professor [Last Name],\n\nI hope this email finds you well. I am writing to request a two-day extension for my course, [Course Name], which I have been taking for the semester",
+            "wall_s": 4.795134356001654,
+            "ttft_s": 1.243451765001737,
+            "generation_tps": 13.235238625720404,
+            "prompt_tokens": 46,
+            "rss_hwm_mib": 1051.65,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 46,
+              "prompt_ms": 1242.146,
+              "prompt_per_token_ms": 27.003173913043476,
+              "prompt_per_second": 37.032683758591986,
+              "predicted_n": 48,
+              "predicted_ms": 3551.126,
+              "predicted_per_token_ms": 75.55587234042554,
+              "predicted_per_second": 13.235238625720404
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "Subject: Request for Two-Day Extension\n\nDear Professor [Last Name],\n\nI hope this email finds you well. I am writing to request a two-day extension for my course, [Course Name], which I have been taking for the semester",
+            "wall_s": 5.8317868360009015,
+            "ttft_s": 1.2450927390000288,
+            "generation_tps": 10.248491018723993,
+            "prompt_tokens": 46,
+            "rss_hwm_mib": 1069.89,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 46,
+              "prompt_ms": 1238.843,
+              "prompt_per_token_ms": 26.93136956521739,
+              "prompt_per_second": 37.131420204174375,
+              "predicted_n": 48,
+              "predicted_ms": 4586.041,
+              "predicted_per_token_ms": 97.57534042553192,
+              "predicted_per_second": 10.248491018723993
+            }
+          }
+        ],
+        "explain": [
+          {
+            "tokens": 48,
+            "text": "A metal spoon feels colder because it conducts heat away from your skin more efficiently. Wood is a poor conductor of heat, so it retains more of the ambient temperature than the metal. When both objects are on the same counter, the metal spoon",
+            "wall_s": 4.864072622000094,
+            "ttft_s": 1.1481724900004338,
+            "generation_tps": 12.647409595239838,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 1053.9,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 42,
+              "prompt_ms": 1138.875,
+              "prompt_per_token_ms": 27.116071428571427,
+              "prompt_per_second": 36.87849851827461,
+              "predicted_n": 48,
+              "predicted_ms": 3716.176,
+              "predicted_per_token_ms": 79.0675744680851,
+              "predicted_per_second": 12.64740959523984
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "A metal spoon feels colder because it conducts heat away from your skin more efficiently. Wood is a poor conductor of heat, so it retains more of the ambient temperature than the metal. When both objects are on the same counter, the metal spoon",
+            "wall_s": 4.723669147999317,
+            "ttft_s": 1.1450833689996216,
+            "generation_tps": 13.132258891028236,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 1069.89,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 42,
+              "prompt_ms": 1139.275,
+              "prompt_per_token_ms": 27.12559523809524,
+              "prompt_per_second": 36.865550459722186,
+              "predicted_n": 48,
+              "predicted_ms": 3578.973,
+              "predicted_per_token_ms": 76.14836170212766,
+              "predicted_per_second": 13.132258891028236
+            }
+          }
+        ],
+        "plan": [
+          {
+            "tokens": 48,
+            "text": "Here is a realistic 20-minute plan for your three-hour appointment:\n\n**Time Allocation:**\n*   **Tidy Apartment (10 mins):** Focus on immediate cleanup.\n*   **Shop for Snacks (10 mins):** Pick",
+            "wall_s": 6.139452593000897,
+            "ttft_s": 2.3149237860016,
+            "generation_tps": 12.278198908389747,
+            "prompt_tokens": 50,
+            "rss_hwm_mib": 1056.38,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 50,
+              "prompt_ms": 2306.061,
+              "prompt_per_token_ms": 46.12122,
+              "prompt_per_second": 21.681993667990568,
+              "predicted_n": 48,
+              "predicted_ms": 3827.923,
+              "predicted_per_token_ms": 81.44517021276596,
+              "predicted_per_second": 12.278198908389745
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "Here is a realistic 20-minute plan for your three-hour appointment:\n\n**Time Allocation:**\n*   **Tidy Apartment (10 mins):** Focus on immediate cleanup.\n*   **Shop for Snacks (10 mins):** Pick",
+            "wall_s": 6.2766501149999385,
+            "ttft_s": 1.7791531390012096,
+            "generation_tps": 10.447810961309754,
+            "prompt_tokens": 50,
+            "rss_hwm_mib": 1069.88,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 50,
+              "prompt_ms": 1772.393,
+              "prompt_per_token_ms": 35.44786,
+              "prompt_per_second": 28.21044768287846,
+              "predicted_n": 48,
+              "predicted_ms": 4498.55,
+              "predicted_per_token_ms": 95.71382978723405,
+              "predicted_per_second": 10.447810961309756
+            }
+          }
+        ],
+        "summary": [
+          {
+            "tokens": 48,
+            "text": "The team note outlines a specific timeline and task allocation for the Thursday demo. The Thursday demo was rescheduled to Friday at 2 p.m., and Priya is responsible for rerunning the search indexing. The team has not yet decided",
+            "wall_s": 5.084175866000805,
+            "ttft_s": 1.532953711999653,
+            "generation_tps": 13.236438845962773,
+            "prompt_tokens": 59,
+            "rss_hwm_mib": 1059.47,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 59,
+              "prompt_ms": 1527.014,
+              "prompt_per_token_ms": 25.88159322033898,
+              "prompt_per_second": 38.637497757060515,
+              "predicted_n": 48,
+              "predicted_ms": 3550.804,
+              "predicted_per_token_ms": 75.54902127659575,
+              "predicted_per_second": 13.236438845962773
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "The team note outlines a specific timeline and task allocation for the Thursday demo. The Thursday demo was rescheduled to Friday at 2 p.m., and Priya is responsible for rerunning the search indexing. The team has not yet decided",
+            "wall_s": 5.13950826799919,
+            "ttft_s": 1.5689034799997899,
+            "generation_tps": 13.16411931621643,
+            "prompt_tokens": 59,
+            "rss_hwm_mib": 1069.88,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 59,
+              "prompt_ms": 1563.104,
+              "prompt_per_token_ms": 26.49328813559322,
+              "prompt_per_second": 37.74540913464491,
+              "predicted_n": 48,
+              "predicted_ms": 3570.311,
+              "predicted_per_token_ms": 75.96406382978724,
+              "predicted_per_second": 13.164119316216429
+            }
+          }
+        ],
+        "indo": [
+          {
+            "tokens": 48,
+            "text": "BFS (Breadth-First Search) dan DFS (Depth-First Search) bisa digalamistikan dengan bahasa seda: \"BFS\" dan \"DFS\".\n\nBFS (Breadth-First Search",
+            "wall_s": 6.256418713999665,
+            "ttft_s": 1.3796606350006186,
+            "generation_tps": 9.638455386255972,
+            "prompt_tokens": 53,
+            "rss_hwm_mib": 1061.96,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 53,
+              "prompt_ms": 1373.277,
+              "prompt_per_token_ms": 25.910886792452832,
+              "prompt_per_second": 38.593816105563555,
+              "predicted_n": 48,
+              "predicted_ms": 4876.3,
+              "predicted_per_token_ms": 103.75106382978724,
+              "predicted_per_second": 9.638455386255972
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "BFS (Breadth-First Search) dan DFS (Depth-First Search) bisa digalamistikan dengan bahasa seda: \"BFS\" dan \"DFS\".\n\nBFS (Breadth-First Search",
+            "wall_s": 5.646813485000166,
+            "ttft_s": 2.060369040000296,
+            "generation_tps": 13.106357252528273,
+            "prompt_tokens": 53,
+            "rss_hwm_mib": 1069.87,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 53,
+              "prompt_ms": 2052.911,
+              "prompt_per_token_ms": 38.734169811320754,
+              "prompt_per_second": 25.816998398858985,
+              "predicted_n": 48,
+              "predicted_ms": 3586.046,
+              "predicted_per_token_ms": 76.29885106382979,
+              "predicted_per_second": 13.106357252528273
+            }
+          }
+        ],
+        "rewrite": [
+          {
+            "tokens": 11,
+            "text": "I need the corrected figures before the next meeting.",
+            "wall_s": 2.0290716079998674,
+            "ttft_s": 1.278225713998836,
+            "generation_tps": 13.308083462976246,
+            "prompt_tokens": 47,
+            "rss_hwm_mib": 1064.31,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 47,
+              "prompt_ms": 1271.798,
+              "prompt_per_token_ms": 27.05953191489362,
+              "prompt_per_second": 36.955554262547984,
+              "predicted_n": 11,
+              "predicted_ms": 751.423,
+              "predicted_per_token_ms": 75.1423,
+              "predicted_per_second": 13.308083462976246
+            }
+          },
+          {
+            "tokens": 11,
+            "text": "I need the corrected figures before the next meeting.",
+            "wall_s": 2.847437300999445,
+            "ttft_s": 1.6154669530005776,
+            "generation_tps": 8.107157160484418,
+            "prompt_tokens": 47,
+            "rss_hwm_mib": 1069.87,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 47,
+              "prompt_ms": 1608.487,
+              "prompt_per_token_ms": 34.22312765957447,
+              "prompt_per_second": 29.220006129984263,
+              "predicted_n": 11,
+              "predicted_ms": 1233.478,
+              "predicted_per_token_ms": 123.3478,
+              "predicted_per_second": 8.107157160484418
+            }
+          }
+        ],
+        "code": [
+          {
+            "tokens": 42,
+            "text": "```python\ndef first_duplicate(lst):\n    seen = set()\n    for item in lst:\n        if item in seen:\n            return item\n        seen.add(item)\n    return None\n```",
+            "wall_s": 4.23655099700045,
+            "ttft_s": 1.1328749479998805,
+            "generation_tps": 13.212180857354527,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 1065.65,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 42,
+              "prompt_ms": 1128.538,
+              "prompt_per_token_ms": 26.86995238095238,
+              "prompt_per_second": 37.2162922294154,
+              "predicted_n": 42,
+              "predicted_ms": 3103.197,
+              "predicted_per_token_ms": 75.68773170731707,
+              "predicted_per_second": 13.212180857354527
+            }
+          },
+          {
+            "tokens": 42,
+            "text": "```python\ndef first_duplicate(lst):\n    seen = set()\n    for item in lst:\n        if item in seen:\n            return item\n        seen.add(item)\n    return None\n```",
+            "wall_s": 4.297755176999999,
+            "ttft_s": 1.18098286500026,
+            "generation_tps": 13.152167044069705,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 1069.87,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 42,
+              "prompt_ms": 1172.309,
+              "prompt_per_token_ms": 27.912119047619047,
+              "prompt_per_second": 35.82673168934129,
+              "predicted_n": 42,
+              "predicted_ms": 3117.357,
+              "predicted_per_token_ms": 76.0330975609756,
+              "predicted_per_second": 13.152167044069703
+            }
+          }
+        ],
+        "tradeoff": [
+          {
+            "tokens": 48,
+            "text": "It sounds like you're juggling a very important work and personal life, and it's great that you're seeking a fair compromise. Here are a few ideas to consider:\n\n1. **Adjust Your Schedule**: You could try to adjust your",
+            "wall_s": 6.154818484001225,
+            "ttft_s": 1.2850354649999645,
+            "generation_tps": 9.65229952687303,
+            "prompt_tokens": 49,
+            "rss_hwm_mib": 1067.61,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 49,
+              "prompt_ms": 1279.514,
+              "prompt_per_token_ms": 26.112530612244896,
+              "prompt_per_second": 38.29579043293001,
+              "predicted_n": 48,
+              "predicted_ms": 4869.306,
+              "predicted_per_token_ms": 103.60225531914892,
+              "predicted_per_second": 9.65229952687303
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "It sounds like you're juggling a very important work and personal life, and it's great that you're seeking a fair compromise. Here are a few ideas to consider:\n\n1. **Adjust Your Schedule**: You could try to adjust your",
+            "wall_s": 4.829906376000508,
+            "ttft_s": 1.2783653990009043,
+            "generation_tps": 13.23508581826763,
+            "prompt_tokens": 49,
+            "rss_hwm_mib": 1067.61,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 49,
+              "prompt_ms": 1276.241,
+              "prompt_per_token_ms": 26.045734693877552,
+              "prompt_per_second": 38.394002386696556,
+              "predicted_n": 48,
+              "predicted_ms": 3551.167,
+              "predicted_per_token_ms": 75.55674468085107,
+              "predicted_per_second": 13.23508581826763
+            }
+          }
+        ]
+      }
+    },
+    "ik-rtr": {
+      "startup_s": 2.266533932999664,
+      "backend": "ik-rtr",
+      "dtype": "Q4_K_M GGUF",
+      "version": [
+        "version: 5849 (77183881)"
+      ],
+      "flags": [
+        "-ngl",
+        "0",
+        "-t",
+        "2",
+        "-tb",
+        "2",
+        "-c",
+        "512",
+        "-np",
+        "1",
+        "--host",
+        "--port",
+        "--spec-type",
+        "none",
+        "-fa",
+        "off",
+        "-rtr"
+      ],
+      "runs": {
+        "email": [
+          {
+            "tokens": 48,
+            "text": "Subject: Request for Two-Day Extension\n\nDear Professor [Last Name],\n\nI hope this email finds you well. I am writing to request an extension of our current meeting, which is currently scheduled for two days. I understand that I have",
+            "wall_s": 4.0708972360007465,
+            "ttft_s": 1.0957865020009194,
+            "generation_tps": 15.78034299750637,
+            "prompt_tokens": 46,
+            "rss_hwm_mib": 750.66,
+            "timings": {
+              "prompt_n": 46,
+              "prompt_ms": 1090.638,
+              "prompt_per_token_ms": 23.709521739130434,
+              "prompt_per_second": 42.177147687867105,
+              "predicted_n": 48,
+              "predicted_ms": 2978.389,
+              "predicted_per_token_ms": 62.04977083333333,
+              "predicted_per_second": 16.11609497617672,
+              "n_ctx": 512,
+              "n_past": 93
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "Subject: Request for Two-Day Extension\n\nDear Professor [Last Name],\n\nI hope this email finds you well. I am writing to request an extension of our current meeting, which is currently scheduled for two days. I understand that I have",
+            "wall_s": 4.102337230000558,
+            "ttft_s": 1.089247030999104,
+            "generation_tps": 15.598920554697616,
+            "prompt_tokens": 46,
+            "rss_hwm_mib": 768.33,
+            "timings": {
+              "prompt_n": 46,
+              "prompt_ms": 1086.973,
+              "prompt_per_token_ms": 23.629847826086955,
+              "prompt_per_second": 42.31935843852607,
+              "predicted_n": 48,
+              "predicted_ms": 3013.029,
+              "predicted_per_token_ms": 62.7714375,
+              "predicted_per_second": 15.93081248139331,
+              "n_ctx": 512,
+              "n_past": 93
+            }
+          }
+        ],
+        "explain": [
+          {
+            "tokens": 48,
+            "text": "A metal spoon feels colder because it conducts heat away from your skin more efficiently than a wooden spoon. Wood is a poor conductor of heat, so it retains more of the ambient temperature than a metal object. When both items are on the same",
+            "wall_s": 4.737001507000969,
+            "ttft_s": 1.0296513690009306,
+            "generation_tps": 12.677977220642122,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 752.88,
+            "timings": {
+              "prompt_n": 42,
+              "prompt_ms": 1023.744,
+              "prompt_per_token_ms": 24.374857142857145,
+              "prompt_per_second": 41.025881470367594,
+              "predicted_n": 48,
+              "predicted_ms": 3707.216,
+              "predicted_per_token_ms": 77.23366666666666,
+              "predicted_per_second": 12.947721416825996,
+              "n_ctx": 512,
+              "n_past": 89
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "A metal spoon feels colder because it conducts heat away from your skin more efficiently than a wooden spoon. Wood is a poor conductor of heat, so it retains more of the ambient temperature than a metal object. When both items are on the same",
+            "wall_s": 5.2923835670007975,
+            "ttft_s": 1.0130229349997535,
+            "generation_tps": 10.982901958438362,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 768.33,
+            "timings": {
+              "prompt_n": 42,
+              "prompt_ms": 1006.119,
+              "prompt_per_token_ms": 23.955214285714288,
+              "prompt_per_second": 41.74456500672385,
+              "predicted_n": 48,
+              "predicted_ms": 4279.379,
+              "predicted_per_token_ms": 89.15372916666666,
+              "predicted_per_second": 11.21658072351152,
+              "n_ctx": 512,
+              "n_past": 89
+            }
+          }
+        ],
+        "plan": [
+          {
+            "tokens": 48,
+            "text": "Here is a realistic 20-minute plan for your three-hour appointment:\n\n**Time Allocation:**\n*   **Tidy Apartment (10 mins):** 0-5 minutes\n*   **Shop for Snacks (10 mins):**",
+            "wall_s": 5.170780348000335,
+            "ttft_s": 2.139029517999006,
+            "generation_tps": 15.503098640609146,
+            "prompt_tokens": 50,
+            "rss_hwm_mib": 755.09,
+            "timings": {
+              "prompt_n": 50,
+              "prompt_ms": 2131.682,
+              "prompt_per_token_ms": 42.63363999999999,
+              "prompt_per_second": 23.45565614383384,
+              "predicted_n": 48,
+              "predicted_ms": 3031.652,
+              "predicted_per_token_ms": 63.159416666666665,
+              "predicted_per_second": 15.832951803175298,
+              "n_ctx": 512,
+              "n_past": 97
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "Here is a realistic 20-minute plan for your three-hour appointment:\n\n**Time Allocation:**\n*   **Tidy Apartment (10 mins):** 0-5 minutes\n*   **Shop for Snacks (10 mins):**",
+            "wall_s": 4.139319100000648,
+            "ttft_s": 1.140997852999135,
+            "generation_tps": 15.66922074964886,
+            "prompt_tokens": 50,
+            "rss_hwm_mib": 768.12,
+            "timings": {
+              "prompt_n": 50,
+              "prompt_ms": 1131.99,
+              "prompt_per_token_ms": 22.6398,
+              "prompt_per_second": 44.17000150178005,
+              "predicted_n": 48,
+              "predicted_ms": 2999.511,
+              "predicted_per_token_ms": 62.4898125,
+              "predicted_per_second": 16.002608425173303,
+              "n_ctx": 512,
+              "n_past": 97
+            }
+          }
+        ],
+        "summary": [
+          {
+            "tokens": 48,
+            "text": "The team note outlines a specific timeline and task allocation for the Thursday demo. The Thursday demo was rescheduled to Friday at 2 p.m., and Priya is responsible for rerunning the search indexing. The team has no new features",
+            "wall_s": 4.28158300999894,
+            "ttft_s": 1.2851866779983538,
+            "generation_tps": 15.681967039174555,
+            "prompt_tokens": 59,
+            "rss_hwm_mib": 757.64,
+            "timings": {
+              "prompt_n": 59,
+              "prompt_ms": 1277.954,
+              "prompt_per_token_ms": 21.660237288135594,
+              "prompt_per_second": 46.16754593670821,
+              "predicted_n": 48,
+              "predicted_ms": 2997.073,
+              "predicted_per_token_ms": 62.43902083333333,
+              "predicted_per_second": 16.015625912348483,
+              "n_ctx": 512,
+              "n_past": 106
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "The team note outlines a specific timeline and task allocation for the Thursday demo. The Thursday demo was rescheduled to Friday at 2 p.m., and Priya is responsible for rerunning the search indexing. The team has no new features",
+            "wall_s": 4.306392856000457,
+            "ttft_s": 1.300698126999123,
+            "generation_tps": 15.636779568651118,
+            "prompt_tokens": 59,
+            "rss_hwm_mib": 768.12,
+            "timings": {
+              "prompt_n": 59,
+              "prompt_ms": 1293.537,
+              "prompt_per_token_ms": 21.92435593220339,
+              "prompt_per_second": 45.61137408516339,
+              "predicted_n": 48,
+              "predicted_ms": 3005.734,
+              "predicted_per_token_ms": 62.619458333333334,
+              "predicted_per_second": 15.969477006281991,
+              "n_ctx": 512,
+              "n_past": 106
+            }
+          }
+        ],
+        "indo": [
+          {
+            "tokens": 48,
+            "text": "BFS (Breadth-First Search) dan DFS (Depth-First Search) bisa digunakan untuk mengambil data dari suatu kata bersimpan. BFS mengambil data dari",
+            "wall_s": 5.171346142000402,
+            "ttft_s": 1.1957733529998222,
+            "generation_tps": 11.82143397012296,
+            "prompt_tokens": 53,
+            "rss_hwm_mib": 760.14,
+            "timings": {
+              "prompt_n": 53,
+              "prompt_ms": 1189.623,
+              "prompt_per_token_ms": 22.445716981132076,
+              "prompt_per_second": 44.55192947681744,
+              "predicted_n": 48,
+              "predicted_ms": 3975.829,
+              "predicted_per_token_ms": 82.82977083333334,
+              "predicted_per_second": 12.072953841827704,
+              "n_ctx": 512,
+              "n_past": 100
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "BFS (Breadth-First Search) dan DFS (Depth-First Search) bisa digunakan untuk mengambil data dari suatu kata bersimpan. BFS mengambil data dari",
+            "wall_s": 5.460939534999852,
+            "ttft_s": 1.1994215569993685,
+            "generation_tps": 11.02881736114191,
+            "prompt_tokens": 53,
+            "rss_hwm_mib": 768.07,
+            "timings": {
+              "prompt_n": 53,
+              "prompt_ms": 1193.099,
+              "prompt_per_token_ms": 22.511301886792452,
+              "prompt_per_second": 44.42213093800263,
+              "predicted_n": 48,
+              "predicted_ms": 4261.563,
+              "predicted_per_token_ms": 88.7825625,
+              "predicted_per_second": 11.263473049676843,
+              "n_ctx": 512,
+              "n_past": 100
+            }
+          }
+        ],
+        "rewrite": [
+          {
+            "tokens": 24,
+            "text": "The report was submitted late, and the figures do not match. I need the corrected figures before the next meeting.",
+            "wall_s": 2.9965492419996735,
+            "ttft_s": 1.560132529000839,
+            "generation_tps": 16.01068121271861,
+            "prompt_tokens": 47,
+            "rss_hwm_mib": 762.49,
+            "timings": {
+              "prompt_n": 47,
+              "prompt_ms": 1550.865,
+              "prompt_per_token_ms": 32.99712765957447,
+              "prompt_per_second": 30.30566812714195,
+              "predicted_n": 24,
+              "predicted_ms": 1436.541,
+              "predicted_per_token_ms": 59.855875,
+              "predicted_per_second": 16.706797787184634,
+              "n_ctx": 512,
+              "n_past": 70
+            }
+          },
+          {
+            "tokens": 24,
+            "text": "The report was submitted late, and the figures do not match. I need the corrected figures before the next meeting.",
+            "wall_s": 2.569796130001123,
+            "ttft_s": 1.110558263000712,
+            "generation_tps": 15.760203704059006,
+            "prompt_tokens": 47,
+            "rss_hwm_mib": 768.32,
+            "timings": {
+              "prompt_n": 47,
+              "prompt_ms": 1105.564,
+              "prompt_per_token_ms": 23.52263829787234,
+              "prompt_per_second": 42.51223809747785,
+              "predicted_n": 24,
+              "predicted_ms": 1459.372,
+              "predicted_per_token_ms": 60.80716666666667,
+              "predicted_per_second": 16.445429952061573,
+              "n_ctx": 512,
+              "n_past": 70
+            }
+          }
+        ],
+        "code": [
+          {
+            "tokens": 42,
+            "text": "```python\ndef first_duplicate(lst):\n    seen = set()\n    for item in lst:\n        if item in seen:\n            return item\n        seen.add(item)\n    return None\n```",
+            "wall_s": 3.6280655820009997,
+            "ttft_s": 1.0164552370006277,
+            "generation_tps": 15.700492804004622,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 764.11,
+            "timings": {
+              "prompt_n": 42,
+              "prompt_ms": 1010.617,
+              "prompt_per_token_ms": 24.062309523809525,
+              "prompt_per_second": 41.5587705332485,
+              "predicted_n": 42,
+              "predicted_ms": 2611.383,
+              "predicted_per_token_ms": 62.17578571428571,
+              "predicted_per_second": 16.083431652882783,
+              "n_ctx": 512,
+              "n_past": 83
+            }
+          },
+          {
+            "tokens": 42,
+            "text": "```python\ndef first_duplicate(lst):\n    seen = set()\n    for item in lst:\n        if item in seen:\n            return item\n        seen.add(item)\n    return None\n```",
+            "wall_s": 3.6845742049990804,
+            "ttft_s": 1.0249963280002703,
+            "generation_tps": 15.41563754752998,
+            "prompt_tokens": 42,
+            "rss_hwm_mib": 768.32,
+            "timings": {
+              "prompt_n": 42,
+              "prompt_ms": 1020.29,
+              "prompt_per_token_ms": 24.29261904761905,
+              "prompt_per_second": 41.164766880004706,
+              "predicted_n": 42,
+              "predicted_ms": 2659.637,
+              "predicted_per_token_ms": 63.32469047619048,
+              "predicted_per_second": 15.791628707225836,
+              "n_ctx": 512,
+              "n_past": 83
+            }
+          }
+        ],
+        "tradeoff": [
+          {
+            "tokens": 48,
+            "text": "Here are a few ways to create a fair compromise between your morning study time and the group's nighttime meeting:\n\n**1. Time Blocking (The Most Effective Method)**\nInstead of trying to \"compromise,\" use a time-block",
+            "wall_s": 4.20084850800049,
+            "ttft_s": 1.20866568800011,
+            "generation_tps": 15.706871020856386,
+            "prompt_tokens": 49,
+            "rss_hwm_mib": 766.07,
+            "timings": {
+              "prompt_n": 49,
+              "prompt_ms": 1202.002,
+              "prompt_per_token_ms": 24.530653061224488,
+              "prompt_per_second": 40.76532318581833,
+              "predicted_n": 48,
+              "predicted_ms": 2992.321,
+              "predicted_per_token_ms": 62.340020833333334,
+              "predicted_per_second": 16.04105976598099,
+              "n_ctx": 512,
+              "n_past": 96
+            }
+          },
+          {
+            "tokens": 48,
+            "text": "Here are a few ways to create a fair compromise between your morning study time and the group's nighttime meeting:\n\n**1. Time Blocking (The Most Effective Method)**\nInstead of trying to \"compromise,\" use a time-block",
+            "wall_s": 5.85787562600126,
+            "ttft_s": 2.2469424640003126,
+            "generation_tps": 13.016098698583987,
+            "prompt_tokens": 49,
+            "rss_hwm_mib": 768.32,
+            "timings": {
+              "prompt_n": 49,
+              "prompt_ms": 2241.244,
+              "prompt_per_token_ms": 45.73967346938776,
+              "prompt_per_second": 21.862858305476777,
+              "predicted_n": 48,
+              "predicted_ms": 3610.913,
+              "predicted_per_token_ms": 75.22735416666667,
+              "predicted_per_second": 13.293036968766625,
+              "n_ctx": 512,
+              "n_past": 96
+            }
+          }
+        ]
+      }
+    }
+  }
+}
