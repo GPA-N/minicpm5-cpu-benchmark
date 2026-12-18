@@ -1,0 +1,59 @@
+{
+  "stock": {
+    "startup_ms": 1584.36,
+    "ready_mib": 833.19,
+    "peak_mib": 889.23,
+    "anon_mib": 876.48,
+    "pss_mib": 888.46,
+    "128": {
+      "ttft_ms": 2721.38,
+      "prefill_tps": 47.11,
+      "total_ms": 3707.7,
+      "cpu_ms": 6640.0
+    },
+    "1024": {
+      "ttft_ms": 24560.67,
+      "prefill_tps": 41.7,
+      "total_ms": 25733.1,
+      "cpu_ms": 43260.0
+    }
+  },
+  "split": {
+    "startup_ms": 2290.02,
+    "ready_mib": 833.43,
+    "peak_mib": 889.1,
+    "anon_mib": 876.48,
+    "pss_mib": 888.35,
+    "128": {
+      "ttft_ms": 2444.24,
+      "prefill_tps": 52.45,
+      "total_ms": 3433.18,
+      "cpu_ms": 6540.0
+    },
+    "1024": {
+      "ttft_ms": 24722.9,
+      "prefill_tps": 41.44,
+      "total_ms": 25818.39,
+      "cpu_ms": 43290.0
+    }
+  },
+  "original": {
+    "startup_ms": 1928.83,
+    "ready_mib": 965.5,
+    "peak_mib": 1021.88,
+    "anon_mib": 1009.01,
+    "pss_mib": 1021.17,
+    "128": {
+      "ttft_ms": 2531.23,
+      "prefill_tps": 50.65,
+      "total_ms": 4167.58,
+      "cpu_ms": 6820.0
+    },
+    "1024": {
+      "ttft_ms": 24106.52,
+      "prefill_tps": 42.5,
+      "total_ms": 25410.14,
+      "cpu_ms": 43700.0
+    }
+  }
+}

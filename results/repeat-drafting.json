@@ -1,0 +1,106 @@
+{
+  "stock": {
+    "prose": {
+      "decode": 13.744,
+      "wall_s": 5.073,
+      "match_text": 3,
+      "token_ids_returned": false
+    },
+    "code": {
+      "decode": 14.217,
+      "wall_s": 4.788,
+      "match_text": 3,
+      "token_ids_returned": false
+    },
+    "explanation": {
+      "decode": 14.564,
+      "wall_s": 4.116,
+      "match_text": 3,
+      "token_ids_returned": false
+    },
+    "repetition": {
+      "decode": 11.752,
+      "wall_s": 5.724,
+      "match_text": 3,
+      "token_ids_returned": false
+    }
+  },
+  "suffix4": {
+    "prose": {
+      "decode": 18.861,
+      "wall_s": 4.336,
+      "match_text": 0,
+      "token_ids_returned": false
+    },
+    "code": {
+      "decode": 29.779,
+      "wall_s": 2.936,
+      "match_text": 3,
+      "token_ids_returned": false
+    },
+    "explanation": {
+      "decode": 31.303,
+      "wall_s": 2.384,
+      "match_text": 1,
+      "token_ids_returned": false
+    },
+    "repetition": {
+      "decode": 38.026,
+      "wall_s": 3.148,
+      "match_text": 3,
+      "token_ids_returned": false
+    }
+  },
+  "suffix8": {
+    "prose": {
+      "decode": 15.31,
+      "wall_s": 4.185,
+      "match_text": 0,
+      "token_ids_returned": false
+    },
+    "code": {
+      "decode": 24.141,
+      "wall_s": 4.358,
+      "match_text": 3,
+      "token_ids_returned": false
+    },
+    "explanation": {
+      "decode": 30.924,
+      "wall_s": 2.397,
+      "match_text": 1,
+      "token_ids_returned": false
+    },
+    "repetition": {
+      "decode": 40.16,
+      "wall_s": 2.71,
+      "match_text": 3,
+      "token_ids_returned": false
+    }
+  },
+  "ngram4": {
+    "prose": {
+      "decode": 15.044,
+      "wall_s": 4.227,
+      "match_text": 3,
+      "token_ids_returned": false
+    },
+    "code": {
+      "decode": 14.656,
+      "wall_s": 4.865,
+      "match_text": 3,
+      "token_ids_returned": false
+    },
+    "explanation": {
+      "decode": 14.971,
+      "wall_s": 4.337,
+      "match_text": 3,
+      "token_ids_returned": false
+    },
+    "repetition": {
+      "decode": 35.83,
+      "wall_s": 2.865,
+      "match_text": 3,
+      "token_ids_returned": false
+    }
+  }
+}

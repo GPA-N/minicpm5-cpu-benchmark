@@ -1,0 +1,56 @@
+{
+  "stock": {
+    "prose": {
+      "median": 15.422894848463255,
+      "min": 10.246813721252083,
+      "max": 15.619173316204305,
+      "matches": 6,
+      "n": 6,
+      "token_ids_returned": false
+    },
+    "code": {
+      "median": 15.406934478486018,
+      "min": 12.379335330274865,
+      "max": 15.736647208958086,
+      "matches": 6,
+      "n": 6,
+      "token_ids_returned": false
+    }
+  },
+  "single": {
+    "prose": {
+      "median": 14.999311742163858,
+      "min": 10.09724275854148,
+      "max": 15.468135881773172,
+      "matches": 6,
+      "n": 6,
+      "token_ids_returned": false
+    },
+    "code": {
+      "median": 15.224874922488198,
+      "min": 11.247874327500138,
+      "max": 15.379668750771987,
+      "matches": 6,
+      "n": 6,
+      "token_ids_returned": false
+    }
+  },
+  "split": {
+    "prose": {
+      "median": 15.463181533761453,
+      "min": 11.105970743402446,
+      "max": 15.609253555739183,
+      "matches": 6,
+      "n": 6,
+      "token_ids_returned": false
+    },
+    "code": {
+      "median": 15.413603428683635,
+      "min": 10.947847533432844,
+      "max": 15.651335205624306,
+      "matches": 6,
+      "n": 6,
+      "token_ids_returned": false
+    }
+  }
+}

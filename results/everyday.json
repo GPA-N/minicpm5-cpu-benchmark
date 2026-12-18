@@ -1,0 +1,295 @@
+{
+  "renderer": [
+    "native chat template"
+  ],
+  "results": {
+    "stock": {
+      "cases": {
+        "email": {
+          "decode": 15.29,
+          "wall": 4.096,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "explain": {
+          "decode": 12.994,
+          "wall": 4.727,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "plan": {
+          "decode": 13.009,
+          "wall": 4.807,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "summary": {
+          "decode": 15.061,
+          "wall": 4.339,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "indo": {
+          "decode": 12.651,
+          "wall": 1.534,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            2,
+            2
+          ]
+        },
+        "rewrite": {
+          "decode": 14.556,
+          "wall": 4.328,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            37,
+            37
+          ]
+        },
+        "code": {
+          "decode": 12.932,
+          "wall": 4.684,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "tradeoff": {
+          "decode": 14.604,
+          "wall": 4.295,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        }
+      },
+      "median_decode": 13.782,
+      "median_wall": 4.334,
+      "match_text": 16,
+      "active_requests": 0
+    },
+    "qkv": {
+      "cases": {
+        "email": {
+          "decode": 13.09,
+          "wall": 4.806,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "explain": {
+          "decode": 15.082,
+          "wall": 4.071,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "plan": {
+          "decode": 13.091,
+          "wall": 4.796,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "summary": {
+          "decode": 13.158,
+          "wall": 5.034,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "indo": {
+          "decode": 14.541,
+          "wall": 1.233,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            2,
+            2
+          ]
+        },
+        "rewrite": {
+          "decode": 15.173,
+          "wall": 3.577,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            37,
+            37
+          ]
+        },
+        "code": {
+          "decode": 13.151,
+          "wall": 4.627,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "tradeoff": {
+          "decode": 13.622,
+          "wall": 5.042,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        }
+      },
+      "median_decode": 13.39,
+      "median_wall": 4.712,
+      "match_text": 16,
+      "active_requests": 0
+    },
+    "ngram4": {
+      "cases": {
+        "email": {
+          "decode": 13.64,
+          "wall": 4.853,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "explain": {
+          "decode": 14.931,
+          "wall": 4.093,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "plan": {
+          "decode": 12.906,
+          "wall": 4.851,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "summary": {
+          "decode": 13.176,
+          "wall": 5.413,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "indo": {
+          "decode": 14.869,
+          "wall": 1.234,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            2,
+            2
+          ]
+        },
+        "rewrite": {
+          "decode": 15.029,
+          "wall": 3.438,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            37,
+            37
+          ]
+        },
+        "code": {
+          "decode": 13.771,
+          "wall": 4.951,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        },
+        "tradeoff": {
+          "decode": 12.901,
+          "wall": 4.838,
+          "draft": 0,
+          "accepted": 0,
+          "matches": 2,
+          "tokens": [
+            48,
+            48
+          ]
+        }
+      },
+      "median_decode": 13.706,
+      "median_wall": 4.845,
+      "match_text": 16,
+      "active_requests": 0
+    }
+  }
+}

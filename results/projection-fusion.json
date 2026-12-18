@@ -1,0 +1,71 @@
+{
+  "stock": {
+    "startup_ms": 1619.99,
+    "ready_mib": 833.31,
+    "peak_mib": 848.32,
+    "anon_mib": 835.61,
+    "pss_mib": 847.58,
+    "128": {
+      "ttft_ms": 2481.88,
+      "prefill_tps": 51.81,
+      "total_ms": 4806.66,
+      "cpu_ms": 8660.0,
+      "decode": 14.0,
+      "matches": 3
+    },
+    "256": {
+      "ttft_ms": 5917.57,
+      "prefill_tps": 43.34,
+      "total_ms": 8467.48,
+      "cpu_ms": 13330.0,
+      "decode": 14.46,
+      "matches": 3
+    }
+  },
+  "qkv": {
+    "startup_ms": 1800.17,
+    "ready_mib": 833.27,
+    "peak_mib": 848.17,
+    "anon_mib": 835.62,
+    "pss_mib": 847.4,
+    "128": {
+      "ttft_ms": 2440.73,
+      "prefill_tps": 52.52,
+      "total_ms": 4598.48,
+      "cpu_ms": 8630.0,
+      "decode": 14.81,
+      "matches": 3
+    },
+    "256": {
+      "ttft_ms": 6002.95,
+      "prefill_tps": 42.7,
+      "total_ms": 8681.65,
+      "cpu_ms": 13280.0,
+      "decode": 14.53,
+      "matches": 3
+    }
+  },
+  "nommap": {
+    "startup_ms": 1690.55,
+    "ready_mib": 833.37,
+    "peak_mib": 848.36,
+    "anon_mib": 835.61,
+    "pss_mib": 847.6,
+    "128": {
+      "ttft_ms": 2479.07,
+      "prefill_tps": 51.72,
+      "total_ms": 4683.2,
+      "cpu_ms": 8620.0,
+      "decode": 15.07,
+      "matches": 3
+    },
+    "256": {
+      "ttft_ms": 6628.02,
+      "prefill_tps": 38.65,
+      "total_ms": 8797.5,
+      "cpu_ms": 13400.0,
+      "decode": 14.77,
+      "matches": 3
+    }
+  }
+}

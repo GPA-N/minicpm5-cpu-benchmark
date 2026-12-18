@@ -1,0 +1,10 @@
+{
+  "email": "Write a short email asking my professor for a two-day extension. I underestimated the work, and the deadline is tomorrow. Be honest and do not invent an excuse.",
+  "explain": "Why does a metal spoon feel colder than a wooden spoon if both have been on the same kitchen counter for hours? Explain in four plain sentences.",
+  "plan": "I have three hours before guests arrive. I need to tidy the apartment, shop for snacks, and make a simple dessert. Give me a realistic plan with 20 minutes of buffer.",
+  "summary": "Summarize this team note in two bullets: The Thursday demo moved to Friday at 2 p.m. because search indexing is delayed. Priya will rerun the index tonight. No new features go in before the demo.",
+  "indo": "Jelaskan dengan bahasa sederhana bedanya BFS dan DFS untuk mahasiswa semester satu. Pakai satu analogi dan jangan tulis kode.",
+  "rewrite": "Rewrite this feedback so it is direct without being harsh: You sent the report late and the numbers do not match. I need the corrected figures before the next meeting.",
+  "code": "Give me a short Python function that returns the first duplicate in a list, or None if all values are unique. Preserve the original order.",
+  "tradeoff": "I study better in the morning but my group can only meet at night. Suggest a fair compromise I can bring to them, and one way to try it for a week."
+}
